@@ -19,17 +19,6 @@ function App() {
             product strategy, automation, and intelligent systems -
             bridging technology, organizations, and real-world constraints.
           </p>
-
-          <div className="actions">
-            <a
-              href={`${import.meta.env.BASE_URL}CV_MiodragStrak.pdf`}
-              className="btn primary"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Download CV
-            </a>
-          </div>
         </div>
       </section>
 
