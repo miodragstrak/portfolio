@@ -5,7 +5,10 @@ function App() {
     <div className="page">
       <section className="hero">
         <div className="hero-avatar">
-          <img src="/portfolio/profile.jpg" alt="Miodrag Strak" />
+          <img
+            src={`${import.meta.env.BASE_URL}profile.jpg`}
+            alt="Miodrag Strak"
+          />
         </div>
 
         <div className="hero-content">
@@ -19,7 +22,7 @@ function App() {
 
           <div className="actions">
             <a
-              href="/portfolio/CV_MiodragStrak.pdf"
+              href={`${import.meta.env.BASE_URL}CV_MiodragStrak.pdf`}
               className="btn primary"
               target="_blank"
               rel="noopener noreferrer"
