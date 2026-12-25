@@ -6,6 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "validate": "npm run lint && npm run build",
+    "check:cname": "node -e \"const domain = 'mstrak.online'; try { const value = require('node:fs').readFileSync('dist/CNAME', 'utf8'); if (![domain, domain + '\\n', domain + '\\r\\n'].includes(value)) throw new Error('Expected only ' + domain + ' with optional final LF or CRLF') } catch (error) { console.error('dist/CNAME check failed.', error.message); process.exitCode = 1 }\"",
+    "predeploy": "npm run validate && npm run check:cname",
     "deploy": "gh-pages -d dist",
     "lint": "eslint .",
     "preview": "vite preview"
