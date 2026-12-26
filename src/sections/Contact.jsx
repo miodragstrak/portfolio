@@ -31,8 +31,8 @@ const icons = {
 
 export function Contact() {
   return (
-    <section className="section">
-      <h3>Contact</h3>
+    <section className="section" id="contact">
+      <h2>Contact</h2>
 
       <p className="muted">{contact.intro}</p>
 

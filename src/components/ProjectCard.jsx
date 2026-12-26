@@ -21,7 +21,7 @@ export function ProjectCard({
         </div>
 
         <div className="project-info">
-          <h4 className="project-title">{title}</h4>
+          <h3 className="project-title">{title}</h3>
           <p className="project-summary">{summary}</p>
           <p className="project-role">
             <strong>Role:</strong> {role}

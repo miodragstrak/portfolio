@@ -3,8 +3,8 @@ import { projects } from "../data/projects";
 
 export function Projects() {
   return (
-    <section className="section">
-      <h3>Projects</h3>
+    <section className="section" id="work">
+      <h2>Projects</h2>
 
       <div className="cards">
         {projects.map(({ id, thumbnail, ...project }) => (
