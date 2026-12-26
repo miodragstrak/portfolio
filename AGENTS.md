@@ -18,9 +18,11 @@
   Keep dependencies and build settings stable unless the scope requires a change.
 - This is a React single page built by Vite with JavaScript, JSX and ES modules.
   `index.html` provides the root. `src/main.jsx` mounts `App` in Strict Mode.
-- `src/App.jsx` holds the introduction, projects, skills, certifications and
-  contact links. `src/components/ProjectCard.jsx` uses local state for each
-  disclosure. Preserve independent toggles and the existing content order.
+- `src/App.jsx` composes Hero, Projects, SkillsAndCertifications and Contact
+  from `src/sections/`. Their content lives in `src/data/profile.js`,
+  `src/data/projects.js` and `src/data/skills.js`. Contact holds its inline SVGs.
+- `src/components/ProjectCard.jsx` uses local state for each disclosure.
+  Preserve independent project toggles, existing behavior and content order unless an approved milestone explicitly changes them.
 - Use native CSS in `src/index.css`. Reuse its color variables, Grid and
   Flexbox conventions. Follow the surrounding JSX and CSS formatting.
 - Keep images in `public/` and `public/thumbs/`. Use `import.meta.env.BASE_URL`
@@ -45,7 +47,7 @@ and generated output. Review public files and visible screenshot details too.
   including both sides of the 768px breakpoint. Check zoom, wrapping,
   horizontal scrolling, image loading and console errors.
 - Verify heading structure, alternative text, contrast, visible focus and
-  keyboard order. Exercise all six disclosures with Enter and Space. Check
+  keyboard order. Exercise every project disclosure with Enter and Space. Check
   `aria-expanded`, focus retention and simultaneous expansion. Respect reduced
   motion preferences and check touch targets and links.
 - For asset or rendering changes, compare bundle and image sizes, loading

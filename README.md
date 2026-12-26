@@ -22,8 +22,13 @@ versions in `package-lock.json`. Start Vite with `npm run dev`.
 ## Where to work
 
 - `index.html` contains the document head and root. `src/main.jsx` mounts React.
-- `src/App.jsx` contains the profile, six projects, skills, certifications and
-  links. `src/components/ProjectCard.jsx` controls expandable project details.
+- `src/App.jsx` composes four sections from `src/sections/` in page order.
+  `Hero.jsx` and `Contact.jsx` read the profile and contact links from
+  `src/data/profile.js`. Contact also holds the inline SVG icons.
+- `src/sections/Projects.jsx` renders the ordered records in `src/data/projects.js`.
+  Each `src/components/ProjectCard.jsx` controls its own expandable details.
+- `src/sections/SkillsAndCertifications.jsx` reads the skill groups and
+  certification list from `src/data/skills.js`.
 - `src/index.css` holds the global styles, color variables and responsive rules.
 - `public/profile.jpg` and `public/thumbs/` supply images. Vite copies the
   contents of `public/` to the root of `dist/`.
