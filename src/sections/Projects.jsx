@@ -4,7 +4,7 @@ import { projects } from "../data/projects";
 export function Projects() {
   return (
     <section className="section" id="work">
-      <h2>Projects</h2>
+      <h2>Selected Work</h2>
 
       <div className="cards">
         {projects.map(({ id, thumbnail, ...project }) => (

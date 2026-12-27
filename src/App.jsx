@@ -1,7 +1,8 @@
 import { SiteHeader } from "./components/SiteHeader";
 import { Hero } from "./sections/Hero";
+import { Expertise } from "./sections/Expertise";
 import { Projects } from "./sections/Projects";
-import { SkillsAndCertifications } from "./sections/SkillsAndCertifications";
+import { Certifications } from "./sections/SkillsAndCertifications";
 import { Contact } from "./sections/Contact";
 
 function App() {
@@ -11,9 +12,10 @@ function App() {
       <SiteHeader />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <Expertise />
         <div className="page">
           <Projects />
-          <SkillsAndCertifications />
+          <Certifications />
           <Contact />
         </div>
       </main>
